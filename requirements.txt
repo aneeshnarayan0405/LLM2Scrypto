@@ -1,0 +1,14 @@
+# Python dependencies for Scrypto LLM POC
+
+# Google Gemini API
+google-generativeai
+
+# Web UI
+streamlit
+
+# Utilities
+requests
+python-dotenv
+
+# Optional: For better terminal output
+colorama

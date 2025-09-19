@@ -1,0 +1,19 @@
+[package]
+name = "scrypto-llm-poc"
+version = "0.1.0"
+edition = "2021"
+authors = ["Scrypto LLM Proof of Concept"]
+
+[dependencies]
+scrypto = { git = "https://github.com/radixdlt/radixdlt-scrypto", tag = "v1.0.1" }
+
+[dev-dependencies]
+scrypto-unit = { git = "https://github.com/radixdlt/radixdlt-scrypto", tag = "v1.0.1" }
+transaction = { git = "https://github.com/radixdlt/radixdlt-scrypto", tag = "v1.0.1" }
+
+[[bin]]
+name = "scrypto"
+path = "src/lib.rs"
+
+[lib]
+crate-type = ["cdylib", "lib"]
